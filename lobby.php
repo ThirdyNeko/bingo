@@ -1,4 +1,5 @@
 <?php
+//lobby.php
 session_name('Bingo');
 session_start();
 date_default_timezone_set('Asia/Manila');
@@ -29,23 +30,24 @@ if (!$game) {
 <title>Lobby</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link href="css/bootstrap.min.css" rel="stylesheet">
+<link href="css/index.css" rel="stylesheet">
 </head>
 
-<body class="bg-dark text-white d-flex align-items-center" style="min-height:100vh;">
+<body class="game-bg d-flex align-items-center">
 
 <div class="container text-center">
 
-    <div class="card bg-dark bg-opacity-50 border-0 shadow-lg p-4 rounded-4 text-white">
+    <div class="card game-card p-4">
 
         <h2 class="mb-3">🎉 You're in!</h2>
 
         <p class="mb-1">
-            <strong class="text-info">Player:</strong>
+            <strong class="label-accent">Player:</strong>
             <?= htmlspecialchars($_SESSION['name']) ?>
         </p>
 
         <p class="mb-3">
-            <strong class="text-info">Game Code:</strong>
+            <strong class="label-accent">Game Code:</strong>
             <span class="badge bg-warning text-dark">
                 <?= htmlspecialchars($_SESSION['game_code']) ?>
             </span>
@@ -55,9 +57,9 @@ if (!$game) {
             <div class="spinner-border text-warning" role="status"></div>
         </div>
 
-        <h5 class="text-warning">Waiting for host to start the game...</h5>
+        <h5 class="text-gold">Waiting for host to start the game...</h5>
 
-        <p class="text-light small mt-3">
+        <p class="text-muted small mt-3 mb-0">
             The game will begin automatically.
         </p>
 

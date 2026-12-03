@@ -2,6 +2,7 @@
 require_once __DIR__ . '/includes/cards_data.php';
 // At this point $cards, $drawnNumbers, $pattern, $autoMode, $userIdNumber,
 // $gameId, $gameOverInitial are all guaranteed to exist.
+//game.php
 
 // Card-change window: while open, players may regenerate the neutral
 // numbers on their card(s). $pdo is expected to already be in scope

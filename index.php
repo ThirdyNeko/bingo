@@ -1,4 +1,5 @@
 <?php
+//index.php
 session_name('Bingo');
 session_start();
 date_default_timezone_set('Asia/Manila');
@@ -135,19 +136,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <link href="css/index.css" rel="stylesheet">
     <link href="css/department_dropdown.css" rel="stylesheet">
 </head>
-<body class="bg-dark d-flex align-items-center" style="min-height: 100vh;">
-
-<style>
-    body {
-        background: radial-gradient(circle at top, #1f1f1f, #0f0f0f);
-    }
-</style>
+<body class="game-bg d-flex align-items-center py-4">
 
 <div class="container">
     <div class="row justify-content-center">
         <div class="col-12 col-sm-10 col-md-6 col-lg-4">
 
-            <div class="card dark-card shadow-lg rounded-4">
+            <div class="card game-card">
                 <div class="card-body p-4">
 
                     <h4 class="text-center mb-4 fw-bold">Join Bingo Game</h4>
@@ -261,7 +256,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                             <div id="departmentError" class="text-danger small mt-1 d-none">Please select a Department from the list.</div>
                         </div>
 
-                        <button type="submit" class="btn btn-success btn-lg w-100 rounded-3">
+                        <button type="submit" class="btn btn-bingo btn-lg w-100">
                             Join Game
                         </button>
 
@@ -270,7 +265,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 </div>
             </div>
 
-            <p class="text-center text-secondary small mt-3">
+            <p class="text-center text-white-50 small mt-3">
                 Scan the QR code to auto-fill the Game Code
             </p>
 
